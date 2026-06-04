@@ -16,7 +16,7 @@
   "dependencies": {
     "@cloudflare/sandbox": "^0.7.0",
     "@maven/shared": "*",
-    "hono": "^4.6.0"
+    "hono": "^4.12.23"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250109.0",
