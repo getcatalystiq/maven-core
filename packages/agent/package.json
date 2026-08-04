@@ -17,7 +17,7 @@
     "@hono/zod-validator": "^0.7.6",
     "@maven/shared": "*",
     "gray-matter": "^4.0.3",
-    "hono": "^4.6.0",
+    "hono": "^4.13.0",
     "zod": "^4.0.0"
   },
   "devDependencies": {

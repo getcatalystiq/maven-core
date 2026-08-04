@@ -15,7 +15,7 @@
   "dependencies": {
     "@hono/zod-validator": "^0.7.6",
     "@maven/shared": "*",
-    "hono": "^4.6.0",
+    "hono": "^4.13.0",
     "zod": "^4.0.0"
   },
   "devDependencies": {
